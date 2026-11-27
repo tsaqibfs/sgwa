@@ -25,3 +25,5 @@ coverage/
 htmlcov/
 .env.e2e
 penelitian/
+bun-trial/
+docs/
